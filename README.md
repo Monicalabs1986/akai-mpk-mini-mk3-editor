@@ -62,3 +62,4 @@ Adopt one habit from day one: save a preset before you touch the controller, the
 Akai, MPK Mini and MPK Mini MK3 are trademarks of inMusic Brands. Akai Mpk Mini Mk3 Editor is an independent utility and is not affiliated with or endorsed by inMusic. Behaviour and available controls depend on the connected controller and firmware.
 
 <!-- m:2bca045599 -->
+
